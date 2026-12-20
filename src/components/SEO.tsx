@@ -11,7 +11,7 @@ interface SEOProps {
 
 export const SEO = ({
   title = "Bulut Hamali — Cloud & AI Infrastructure Engineer",
-  description = "Bulut Hamali, PhD in Biochemistry and 3× AWS Certified cloud and data engineer. Cloud-based applications, AI tools, and workflows for scientific data.",
+  description = "Bulut Hamali, PhD in Biochemistry and 4× AWS Certified cloud, data, and machine learning engineer. Cloud-based applications, AI tools, and workflows for scientific data.",
   canonical = "https://buluthamali.com",
   ogImage = "https://buluthamali.com/lovable-uploads/8c42eaae-f199-448f-a1f3-675e636cb3ed.png",
   ogType = "website",

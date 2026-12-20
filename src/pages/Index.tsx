@@ -57,6 +57,13 @@ const platforms = [
 ];
 const credentials = [
   [
+    "Machine Learning Engineer – Associate",
+    "aws-machine-learning-engineer-associate.png",
+    "4020afdf-074c-4a5e-9b14-815744123b66",
+    "December 2026",
+    "December 2029",
+  ],
+  [
     "Data Engineer – Associate",
     "aws-data-engineer-associate.png",
     "6688ffec-b8a3-4595-9309-7e7ef7eca933",
@@ -151,8 +158,8 @@ export default function Index() {
             <span>Grounded in science.</span>
           </h1>
           <p className="hero-description">
-            I’m Bulut, an AWS Certified Solutions Architect and Data Engineer
-            with a PhD in Biochemistry. I develop cloud-based applications, AI
+            I’m Bulut, an AWS Certified Solutions Architect, Data Engineer, and
+            Machine Learning Engineer with a PhD in Biochemistry. I develop cloud-based applications, AI
             tools, and reproducible workflows for scientific data.
           </p>
           <div className="hero-actions">
@@ -177,7 +184,7 @@ export default function Index() {
               <span>Based in Cincinnati, Ohio.</span>
             </div>
             <a href="#certifications">
-              3× AWS Certified <ArrowUpRight size={14} />
+              4× AWS Certified <ArrowUpRight size={14} />
             </a>
           </div>
         </section>
