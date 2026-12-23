@@ -41,19 +41,10 @@ const projects = [
     "Connecting Kubernetes, HPC, and reproducible scientific inference.",
     "https://bioflow-mlops.vercel.app/",
   ],
-  [
-    "OncoAtlas",
-    "In development",
-    "Exploring breast cancer signals across independent public cohorts.",
-    "https://oncology-multiomics-atlas.vercel.app",
-  ],
 ];
-const platforms = [
-  ["Single-cell", "https://scrna-reproducell.buluthamali.com/"],
-  ["Genomics", "https://genomics-reproducell.vercel.app"],
-  ["Multi-omics", "https://multiomics-reproducell.vercel.app"],
-  ["Perturb-seq", "https://perturb-reproducell.vercel.app"],
-  ["Spatial", "https://spatial-reproducell.vercel.app"],
+const genomicsProjects = [
+  ["Single-cell workflow", "https://scrna-reproducell.buluthamali.com/"],
+  ["Variant-calling pilot", "https://genomics-reproducell.vercel.app"],
 ];
 const credentials = [
   [
@@ -200,19 +191,21 @@ export default function Index() {
             </div>
             <article className="feature feature-main">
               <div className="feature-copy">
-                <p className="eyebrow">01 / Scientific platforms</p>
-                <h3>Reproducell</h3>
+                <p className="eyebrow">01 / Cancer genomics</p>
+                <h3>OncoAtlas</h3>
                 <p className="feature-lead">
-                  Reproducible workflows
+                  Public breast cancer data,
                   <br />
-                  <span>for biological data.</span>
+                  <span>from cohort to cell.</span>
                 </p>
                 <p className="feature-detail">
-                  A family of analysis platforms connecting quality control,
-                  biological interpretation, and exportable workflow records.
+                  I analyzed 45 bulk RNA-seq samples, 10,000 single cells, one
+                  spatial tissue section, and DNA methylation data. The datasets
+                  come from different patients, and the site lists what the
+                  results cannot show.
                 </p>
-                <External href={platforms[0][1]}>
-                  View the single-cell platform
+                <External href="https://oncology-multiomics-atlas.vercel.app">
+                  Explore OncoAtlas
                 </External>
               </div>
               <div className="feature-visual">
@@ -220,19 +213,19 @@ export default function Index() {
                   <i />
                   <i />
                   <i />
-                  <small>Reproducell / single-cell analysis</small>
+                  <small>OncoAtlas / single-cell map, labels from the source study</small>
                 </div>
                 <img
-                  src="/project-screenshots/scrna-reproducell.jpg"
-                  alt="Reproducell single-cell analysis interface"
+                  src="/project-screenshots/oncology-multiomics-atlas.jpg"
+                  alt="OncoAtlas map of 10,000 breast cancer single cells, colored by cell type"
                   width="1440"
                   height="900"
                   loading="lazy"
                 />
               </div>
               <div className="platform-links">
-                <span>Analysis platforms</span>
-                {platforms.map(([name, url]) => (
+                <span>More genomics projects</span>
+                {genomicsProjects.map(([name, url]) => (
                   <External key={name} href={url}>
                     {name}
                   </External>
@@ -301,7 +294,7 @@ export default function Index() {
                 "Scientific computing",
                 "Analyzing biological data and developing workflows that record parameters, software versions, and results.",
                 "Scanpy · Seurat · R · Nextflow · nf-core",
-                "The Reproducell platform family",
+                "OncoAtlas & the single-cell workflow",
               ],
               [
                 "Cloud infrastructure",
