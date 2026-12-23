@@ -242,15 +242,16 @@ export default function Index() {
                     target prioritization
                   </h3>
                   <p className="feature-detail">
-                    A leakage-safe ML workflow that combines population genetics
-                    and functional genomics to rank candidate drug targets.
+                    A model trained on 2021 data and tested on 338 genes that
+                    gained a clinical-phase drug by 2026. It beat chance, but
+                    ranking by gene essentiality alone did better (14.71×).
                   </p>
                   <div className="result">
                     <strong>5.59×</strong>
                     <span>
-                      enrichment in the top 1% of ranked genes
+                      the rate expected by chance
                       <br />
-                      against a later clinical-phase release
+                      in the top 1% of genes
                     </span>
                   </div>
                   <External href="https://drugtargets.buluthamali.com/">
@@ -344,7 +345,7 @@ export default function Index() {
                   I earned my PhD in Biochemistry at the Medical University of Vienna, then did postdoctoral research at Oregon State University, UCSF, The Ohio State University and the University of Cincinnati. Sequencing data led me from the bench into computational biology.
                 </p>
                 <p>
-                  At the University of Cincinnati, I used single-cell RNA-seq and spatial transcriptomics to study the Mediator complex. I now build reproducible analysis workflows with Nextflow and AWS, and contribute to nf-core.
+                  At the University of Cincinnati, I used single-cell RNA-seq and spatial transcriptomics to study the Mediator complex. I now build reproducible analysis workflows with Nextflow, nf-core pipelines, and AWS.
                 </p>
                 <p>
                   I share research and technical work through publications and a
