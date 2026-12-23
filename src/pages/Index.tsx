@@ -150,17 +150,15 @@ export default function Index() {
       <main id="main">
         <section id="top" className="hero shell">
           <p className="eyebrow">
-            Cloud & AI engineer · Computational biologist
+            Bioinformatics Scientist · Computational Biologist
           </p>
           <h1>
-            Cloud engineering.
+            Bioinformatics.
             <br />
-            <span>Grounded in science.</span>
+            <span>Grounded in biology.</span>
           </h1>
           <p className="hero-description">
-            I’m Bulut, an AWS Certified Solutions Architect, Data Engineer, and
-            Machine Learning Engineer with a PhD in Biochemistry. I develop cloud-based applications, AI
-            tools, and reproducible workflows for scientific data.
+            I’m Bulut, a computational biologist with a PhD in Biochemistry and 14+ years of wet lab experience. I analyze single-cell and genomic data and build reproducible Nextflow pipelines on AWS.
           </p>
           <div className="hero-actions">
             <a className="primary-link" href="#projects">
@@ -300,6 +298,12 @@ export default function Index() {
           <div className="expertise-grid">
             {[
               [
+                "Scientific computing",
+                "Analyzing biological data and developing workflows that record parameters, software versions, and results.",
+                "Scanpy · Seurat · R · Nextflow · nf-core",
+                "The Reproducell platform family",
+              ],
+              [
                 "Cloud infrastructure",
                 "Configuring cloud resources and infrastructure as code for applications and scientific workflows.",
                 "AWS · Terraform · Docker · Nextflow",
@@ -310,12 +314,6 @@ export default function Index() {
                 "Building applications that connect language models, APIs, and web interfaces, including multi-agent workflows.",
                 "Python · React · Next.js · LLM APIs",
                 "ResearchGapFinder & ClinPilot",
-              ],
-              [
-                "Scientific computing",
-                "Analyzing biological data and developing workflows that record parameters, software versions, and results.",
-                "Scanpy · Seurat · R · Multi-omics",
-                "The Reproducell platform family",
               ],
             ].map(([title, description, tools, evidence], i) => (
               <article key={title}>
@@ -350,16 +348,10 @@ export default function Index() {
               </div>
               <div className="about-copy">
                 <p>
-                  I earned my PhD in Biochemistry at the Medical University of
-                  Vienna. My work with sequencing data led me from laboratory
-                  research into computational biology, software development, and
-                  cloud infrastructure.
+                  I earned my PhD in Biochemistry at the Medical University of Vienna, then did postdoctoral research at Oregon State University, UCSF and the University of Cincinnati. Sequencing data led me from the bench into computational biology.
                 </p>
                 <p>
-                  I now develop scientific analysis platforms and AI
-                  applications. My projects combine data processing, web
-                  interfaces, and cloud services, with an emphasis on recording
-                  how results were produced.
+                  At the University of Cincinnati, I used single-cell RNA-seq and spatial transcriptomics to study the Mediator complex. I now build reproducible analysis workflows with Nextflow and AWS, and contribute to nf-core.
                 </p>
                 <p>
                   I share research and technical work through publications and a
@@ -390,6 +382,14 @@ export default function Index() {
                   </External>
                 </div>
                 <div className="education">
+                  <span>Postdoc</span>
+                  <small>University of Cincinnati · 2026 to present</small>
+                  <span>Postdoc</span>
+                  <small>University of Cincinnati · 2024 to 2025</small>
+                  <span>Postdoc</span>
+                  <small>UCSF · 2021 to 2022</small>
+                  <span>Postdoc</span>
+                  <small>Oregon State University · 2019 to 2021</small>
                   <span>PhD · Biochemistry</span>
                   <small>Medical University of Vienna</small>
                   <span>MS · Genetics & Developmental Biology</span>
@@ -534,9 +534,7 @@ export default function Index() {
               <p className="eyebrow">Contact</p>
               <h2>Get in touch</h2>
               <p>
-                I’m open to cloud and AI engineering roles, research
-                collaborations, and projects involving data, software, and
-                scientific workflows.
+                I’m open to bioinformatics scientist, staff scientist and bioinformatics engineer roles, research collaborations, and projects involving genomic data and cloud-based scientific workflows.
               </p>
               <div className="about-links">
                 <External href="https://github.com/BulutHamali">
@@ -591,7 +589,7 @@ export default function Index() {
       </main>
       <footer className="shell site-footer">
         <span>© {new Date().getFullYear()} Bulut Hamali</span>
-        <span>Cloud engineering · Scientific computing</span>
+        <span>Bioinformatics · Cloud computing</span>
         <a href="#top">Back to top ↑</a>
       </footer>
     </div>
