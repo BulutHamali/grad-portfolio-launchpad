@@ -15,7 +15,7 @@ export const SEO = ({
   canonical = "https://buluthamali.com",
   ogImage = "https://buluthamali.com/lovable-uploads/8c42eaae-f199-448f-a1f3-675e636cb3ed.png",
   ogType = "website",
-  keywords = "Bulut Hamali, AWS Certified Data Engineer Associate, AWS Certified Solutions Architect Associate, AWS Certified Cloud Practitioner, cloud engineer, data engineer, AI ML engineer, AWS, Terraform, computational biology, bioinformatics, former Nextflow Ambassador, single-cell RNA-seq, full-stack developer, Next.js, Python, multi-agent AI, PhD biochemistry"
+  keywords = "Bulut Hamali, bioinformatics, bioinformatics scientist, computational biology, single-cell RNA-seq, genomics, variant calling, Nextflow, Scanpy, Seurat, R, Python, PhD biochemistry, former Nextflow Ambassador, AWS, Terraform, cloud engineering, data engineering, machine learning, AWS Certified"
 }: SEOProps) => {
   return (
     <Helmet>
