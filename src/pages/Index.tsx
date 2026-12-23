@@ -155,7 +155,7 @@ export default function Index() {
           <h1>
             Bioinformatics.
             <br />
-            <span>Grounded in biology.</span>
+            <span>Reproducible by design.</span>
           </h1>
           <p className="hero-description">
             I’m Bulut, a computational biologist with a PhD in Biochemistry and 14+ years of wet lab experience. I analyze single-cell and genomic data and build reproducible Nextflow pipelines on AWS.
@@ -348,7 +348,7 @@ export default function Index() {
               </div>
               <div className="about-copy">
                 <p>
-                  I earned my PhD in Biochemistry at the Medical University of Vienna, then did postdoctoral research at Oregon State University, UCSF and the University of Cincinnati. Sequencing data led me from the bench into computational biology.
+                  I earned my PhD in Biochemistry at the Medical University of Vienna, then did postdoctoral research at Oregon State University, UCSF, The Ohio State University and the University of Cincinnati. Sequencing data led me from the bench into computational biology.
                 </p>
                 <p>
                   At the University of Cincinnati, I used single-cell RNA-seq and spatial transcriptomics to study the Mediator complex. I now build reproducible analysis workflows with Nextflow and AWS, and contribute to nf-core.
@@ -386,6 +386,8 @@ export default function Index() {
                   <small>University of Cincinnati · 2026 to present</small>
                   <span>Postdoc</span>
                   <small>University of Cincinnati · 2024 to 2025</small>
+                  <span>Postdoc</span>
+                  <small>The Ohio State University · 2022 to 2023</small>
                   <span>Postdoc</span>
                   <small>UCSF · 2021 to 2022</small>
                   <span>Postdoc</span>
