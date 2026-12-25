@@ -345,7 +345,7 @@ export default function Index() {
                   I earned my PhD in Biochemistry at the Medical University of Vienna, then did postdoctoral research at Oregon State University, UCSF, The Ohio State University and the University of Cincinnati. Sequencing data led me from the bench into computational biology.
                 </p>
                 <p>
-                  At the University of Cincinnati, I used single-cell RNA-seq and spatial transcriptomics to study the Mediator complex. I now build reproducible analysis workflows with Nextflow, nf-core pipelines, and AWS.
+                  At the University of Cincinnati, I used single-cell RNA-seq and spatial transcriptomics to study the Mediator complex. I now build reproducible analysis workflows with Nextflow, nf-core pipelines and AWS.
                 </p>
                 <p>
                   I share research and technical work through publications and a
@@ -538,6 +538,9 @@ export default function Index() {
                 </External>
                 <External href="https://www.linkedin.com/in/bulut-hamali/">
                   LinkedIn
+                </External>
+                <External href="https://www.youtube.com/@BulutHamali">
+                  YouTube
                 </External>
               </div>
             </div>
